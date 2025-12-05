@@ -1,3 +1,0 @@
-Sistema de Login
-Usuário: admin
-Senha: 1234
